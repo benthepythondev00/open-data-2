@@ -1,0 +1,27 @@
+{
+  "name": "open-data-2",
+  "displayName": "Open Data 2",
+  "version": "1.0.0",
+  "description": "20 read-only open-data tools for AI agents: MET Norway weather and ocean forecasts, Minneapolis Institute of Art, MusicBrainz, NASA EONET and POWER, NCBI ClinVar and Gene, NHL scoreboards, NOAA solar flares and tides, Nobel laureates, OBIS marine occurrences, Open-Meteo, Open Tree of Life, OpenF1 drivers, OpenLigaDB matches, ORCID researchers and Paleobiology Database fossils. Hosted remote MCP server on MCPize, Free 50 calls/mo, Pro $9/1,234 calls, Business $29/3,977 calls.",
+  "homepage": "https://mcpize.com/mcp/open-data-2",
+  "repository": "https://github.com/benthepythondev00/open-data-2",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://github.com/benthepythondev00"
+  },
+  "keywords": [
+    "open data",
+    "public data",
+    "weather forecast",
+    "ocean forecast",
+    "nasa",
+    "noaa",
+    "museum art",
+    "musicbrainz",
+    "ncbi",
+    "nhl scores",
+    "nobel prize",
+    "paleobiology",
+    "remote mcp"
+  ]
+}
